@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0132-palindrome-partitioning-ii) |
+| [0242-valid-anagram](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0424-longest-repeating-character-replacement) |
@@ -442,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -548,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0242-valid-anagram) |
 | [0354-russian-doll-envelopes](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
