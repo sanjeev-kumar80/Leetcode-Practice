@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0115-distinct-subsequences) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0042-trapping-rain-water) |
 | [0047-permutations-ii](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0054-spiral-matrix) |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0133-clone-graph) |
@@ -546,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0147-insertion-sort-list) |
