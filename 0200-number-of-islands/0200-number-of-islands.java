@@ -1,69 +1,54 @@
 class Solution {
-
-    class Pair {
+    class Pair{
         int row;
         int col;
 
-        Pair(int row, int col) {
-            this.row = row;
-            this.col = col;
+        public Pair(int row,int col){
+            this.row=row;
+            this.col=col;
         }
     }
-
     public int numIslands(char[][] grid) {
+        int m=grid.length;
+        int n=grid[0].length;
 
-        int n = grid.length;
-        int m = grid[0].length;
+        boolean[][] vis=new boolean[m][n];
+        int count=0;
 
-        boolean[][] vis = new boolean[n][m];
-
-        int count = 0;
-
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-
-                if (grid[i][j] == '1' && vis[i][j] == false) {
+        for(int i=0;i<m;i++){
+            for(int j=0;j<n;j++){
+                if(vis[i][j]==false && grid[i][j]=='1'){
+                    bfs(i,j,vis,grid);
                     count++;
-                    bfs(i, j, grid, vis);
                 }
             }
         }
-
         return count;
     }
 
-    private void bfs(int i, int j, char[][] grid, boolean[][] vis) {
+    private void bfs(int i,int j,boolean[][] vis,char[][] grid){
 
-        int n = grid.length;
-        int m = grid[0].length;
+        int m=grid.length;
+        int n=grid[0].length;
+        Queue<Pair> q=new LinkedList<>();
+        q.add(new Pair(i,j));
+        vis[i][j]=true;
 
-        Queue<Pair> q = new ArrayDeque<>();
+        while(q.size()>0){
+            Pair curr=q.poll();
+            int row=curr.row;
+            int col=curr.col;
 
-        q.add(new Pair(i, j));
-        vis[i][j] = true;
+            int[] dr={-1,0,1,0};
+            int[] dc={0,1,0,-1};
 
-        int[] dr = {-1, 1, 0, 0};
-        int[] dc = {0, 0, -1, 1};
+            for(int k=0;k<4;k++){
+                int newrow=row+dr[k];
+                int newcol=col+dc[k];
 
-        while (q.size() > 0) {
-
-            Pair curr = q.remove();
-
-            int row = curr.row;
-            int col = curr.col;
-
-            for (int idx = 0; idx < 4; idx++) {
-
-                int newrow = row + dr[idx];
-                int newcol = col + dc[idx];
-
-                if (newrow >= 0 && newrow < n &&
-                    newcol >= 0 && newcol < m &&
-                    grid[newrow][newcol] == '1' &&
-                    vis[newrow][newcol] == false) {
-
-                    q.add(new Pair(newrow, newcol));
-                    vis[newrow][newcol] = true;
+                if(newrow >-1 && newrow <m && newcol>-1 && newcol<n && vis[newrow][newcol]==false && grid[newrow][newcol]=='1'){
+                    q.add(new Pair(newrow,newcol));
+                    vis[newrow][newcol]=true;
                 }
             }
         }
