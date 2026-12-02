@@ -1,93 +1,53 @@
 class Solution {
 
-    class Pair {
-        int first;
-        int secound;
-
-        Pair(int first, int secound) {
-            this.first = first;
-            this.secound = secound;
+    class Pair{
+        int row;
+        int col;
+        Pair(int row,int col){
+            this.row=row;
+            this.col=col;
         }
     }
-
     public int orangesRotting(int[][] grid) {
+        int count=0;
+        Queue<Pair> q = new ArrayDeque<>();
 
-        int count = 0;
-        int ans = 0;
-
-        Queue<Pair> q = new LinkedList<>();
-
-        // Add all rotten oranges
-        // Count fresh oranges
-        for (int i = 0; i < grid.length; i++) {
-            for (int j = 0; j < grid[0].length; j++) {
-
-                if (grid[i][j] == 2) {
-                    q.add(new Pair(i, j));
+        for(int i=0;i<grid.length;i++){
+            for(int j=0;j<grid[0].length;j++){
+                if(grid[i][j]==2){
+                    q.add(new Pair(i,j));
                 }
-
-                if (grid[i][j] == 1) {
-                    count++;
-                }
+                if(grid[i][j]==1) count++;
             }
         }
+int ans=0;
+        // bfs start hwre 
+        while(q.size()>0  && count>0){
+            int size=q.size();
 
-        // BFS
-        while (!q.isEmpty() && count > 0) {
+            for(int idx=0;idx<size;idx++){
+                Pair curr=q.remove();
+                int row=curr.row;
+                int col=curr.col;
 
-            int size = q.size();
+                int [] dr={-1,1,0,0};
+                int [] dc={0,0,-1,1};
 
-            for (int i = 0; i < size; i++) {
-
-                Pair p = q.poll();
-
-                int row = p.first;
-                int col = p.secound;
-
-                // Right
-                if (col + 1 < grid[0].length &&
-                    grid[row][col + 1] == 1) {
-
-                    grid[row][col + 1] = 2;
-                    q.add(new Pair(row, col + 1));
-                    count--;
+                for(int i=0;i<4;i++){
+                    int nr=row+dr[i];
+                    int nc=col+dc[i];
+                    if(nr>=0 && nr<grid.length && nc >=0 && nc<grid[0].length && grid[nr][nc]==1){
+                        q.add(new Pair(nr,nc));
+                        grid[nr][nc]=2;
+                        count--;
+                    }
                 }
-
-                // Left
-                if (col - 1 >= 0 &&
-                    grid[row][col - 1] == 1) {
-
-                    grid[row][col - 1] = 2;
-                    q.add(new Pair(row, col - 1));
-                    count--;
-                }
-
-                // Up
-                if (row - 1 >= 0 &&
-                    grid[row - 1][col] == 1) {
-
-                    grid[row - 1][col] = 2;
-                    q.add(new Pair(row - 1, col));
-                    count--;
-                }
-
-                // Down
-                if (row + 1 < grid.length &&
-                    grid[row + 1][col] == 1) {
-
-                    grid[row + 1][col] = 2;
-                    q.add(new Pair(row + 1, col));
-                    count--;
-                }
+                
             }
-
             ans++;
         }
 
-        if (count == 0) {
-            return ans;
-        }
-
+        if(count==0) return ans;
         return -1;
     }
 }
