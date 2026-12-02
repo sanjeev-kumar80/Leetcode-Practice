@@ -1,35 +1,34 @@
 class Solution {
-    public int findCircleNum(int[][] adj) {
-        int n=adj.length;
+    public int findCircleNum(int[][] board) {
+        int n=board.length;
+        boolean [] vis=new boolean [n];
         int count=0;
 
-        boolean[] vis=new boolean[n];
-
-        for(int i=0;i<n;i++){
+        for(int i=0;i<board.length;i++){
             if(!vis[i]){
-                bfs(i,vis,adj);
+                bfs(i,vis,board);
                 count++;
             }
         }
         return count;
+
     }
 
-    public void bfs(int i,boolean [] vis,int[][] adj){
+    private static void bfs(int idx,boolean[] vis,int [][ ] board){
         Queue<Integer> q=new LinkedList<>();
 
-        q.add(i);
-        vis[i]=true;
+        q.add(idx);
+        vis[idx]=true;
 
         while(q.size()>0){
-            int front =q.remove();
-
-            for(int j=0;j<adj[0].length;j++){
-                if(adj[front][j]==1 && vis[j]==false){
+            int curr=q.poll();
+            for(int j=0;j<board.length;j++){
+                if(board[curr][j]==1 && vis[j]==false){
                     q.add(j);
                     vis[j]=true;
-                    
                 }
             }
+
         }
     }
 }
