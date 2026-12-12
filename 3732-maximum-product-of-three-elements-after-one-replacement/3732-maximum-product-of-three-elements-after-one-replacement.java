@@ -6,6 +6,7 @@ class Solution {
         for (int num : nums) {
             long value = Math.abs(num);
 
+
             if (value > first) {
                 second = first;
                 first = value;
