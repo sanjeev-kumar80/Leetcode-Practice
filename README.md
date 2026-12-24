@@ -423,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0070-climbing-stairs) |
 | [0233-number-of-digit-one](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0233-number-of-digit-one) |
+| [0319-bulb-switcher](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0509-fibonacci-number) |
@@ -1269,4 +1270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sanjeev-kumar80/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
